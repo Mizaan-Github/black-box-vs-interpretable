@@ -1,0 +1,18 @@
+# Data are downloaded by the scripts, never committed
+data/
+# Result tables are committed so that the numbers can be checked without a run;
+# figures are redrawn by the scripts
+outputs/*.png
+outputs/report/
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+# Editors and OS
+.vscode/
+.idea/
+desktop.ini
+Thumbs.db
+.DS_Store
