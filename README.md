@@ -3,7 +3,7 @@
 # Black box vs interpretable models
 
 **Does an interpretable model cost accuracy, and can we trust the explanation of a black box?**
-Forecasting and Predictive Analytics, CentraleSupélec × ESSEC, 2026.
+Forecasting and Predictive Analytics, CentraleSupélec, 2026.
 Team: Nawfel B., Mizaan K., Bryan B., Alexandre G., Jakob B. ([team repository](https://github.com/Arracheur2Bonnet/Black-Box-Projet))
 
 [Report (PDF)](report/Interpretable-or-explained-report.pdf) · [Slides (PDF)](slides/Interpretable-or-explained-slides.pdf) · [Results](docs/results.md) · [Methodology](docs/methodology.md)
