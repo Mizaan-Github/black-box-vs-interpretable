@@ -1,3 +1,5 @@
+![Illustration: rows of beads, one string per model. On some strings the colours disagree](assets/banner.jpg)
+
 # Black box vs interpretable models
 
 **Does an interpretable model cost accuracy, and can we trust the explanation of a black box?**
@@ -9,6 +11,8 @@ Team: Nawfel B., Mizaan K., Bryan B., Alexandre G., Jakob B. ([team repository](
 Code for a course project on the debate opened by Rudin (2019), "Stop explaining
 black box machine learning models for high stakes decisions and use interpretable
 models instead".
+
+![Accuracy on recidivism and error on electricity demand, readable models against black boxes](assets/blackbox.png)
 
 ## The question
 
